@@ -44,6 +44,9 @@ jobs:
     runs-on: ubuntu-latest
     needs: requires-approval
     if: always() && (needs.requires-approval.result == 'success' || needs.requires-approval.result == 'skipped')
+    permissions:
+      id-token: write
+      contents: read
     name: Integration Tests on Node.js ${{ matrix.node-version }}
     strategy:
       fail-fast: false
@@ -56,9 +59,9 @@ jobs:
       - name: Integration tests (HANA + ANS)
         uses: ./.github/actions/integration-tests
         with:
-          CF_API: ${{ secrets.CF_API }}
-          CF_USERNAME: ${{ secrets.CF_USERNAME }}
-          CF_PASSWORD: ${{ secrets.CF_PASSWORD }}
-          CF_ORG: ${{ secrets.CF_ORG }}
-          CF_SPACE: ${{ secrets.CF_SPACE }}
+          CF_API: ${{ vars.CF_API }}
+          CF_USER_ORIGIN: ${{ vars.CF_USER_ORIGIN }}
+          CIS_ISSUER_URI: ${{ vars.CIS_ISSUER_URI }}
+          CF_ORG: ${{ vars.CF_ORG }}
+          CF_SPACE: ${{ vars.CF_SPACE }}
           NODE_VERSION: ${{ matrix.node-version }}
