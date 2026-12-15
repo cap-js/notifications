@@ -4,9 +4,10 @@ on:
   workflow_dispatch:
   push:
     branches: ["main"]
-  pull_request_target:
-    branches: ["main"]
-    types: [reopened, synchronize, opened]
+# REVISIT security
+#  pull_request_target:
+#    branches: ["main"]
+#    types: [reopened, synchronize, opened]
 
 permissions:
   contents: read
