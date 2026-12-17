@@ -350,7 +350,7 @@ event BookOrdered { ... }
 }
 ```
 
-> **Note:** `Enabled`, `DefaultPreference`, and `EditablePreference` are required ANS fields. Use the values as shown above without changing them.
+> **Note:** `Enabled`, `DefaultPreference`, and `EditablePreference` are required SAP Alert Notification Service (ANS) fields. Use the values as shown above without changing them.
 
 ## Send Notifications
 
@@ -573,6 +573,9 @@ To make notification type keys unique per application, the plugin prefixes them 
   }
 }
 ```
+
+> [!NOTE]
+> On a shared ANS instance, the prefix is also how the plugin identifies which notification types it owns — on startup it only creates, updates, and deletes types under its own prefix. Make sure the prefix is unique per application; two applications using the same prefix will overwrite each other's types.
 
 ### Custom Destination Name
 
