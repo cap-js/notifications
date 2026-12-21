@@ -4,19 +4,19 @@ All notable changes to this project will be documented in this file.
 This project adheres to [Semantic Versioning](http://semver.org/).
 The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
-## Version 1.1.1 - 2026-09-29
+## [1.1.1] - 2026-09-29
 
 ### Fixed
 
 - Reset found condition when checking actions and templates.
 
-## Version 1.1.0 - 2026-09-04
+## [1.1.0] - 2026-09-04
 
 ### Added
 
 - Support for adding `@notifications` annotations directly onto entities.
 
-## Version 1.0.0 - 2026-08-07
+## [1.0.0] - 2026-08-07
 
 ### Added
 
@@ -54,7 +54,7 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
   In practice this means the plugin "just works" without configuration: applications can pass emails, UUIDs, or a mix of both, and the correct recipient key is chosen per value — no upfront configuration about Work Zone's authentication identifier required.
 - `buildNotificationFromEvent` now respects `authenticationIdentifier` config when resolving recipient keys, consistent with the rest of the API.
 
-## Version 0.3.0 - 2026-01-09
+## [0.3.0] - 2026-01-09
 
 ### Added
 
@@ -64,43 +64,43 @@ The format is based on [Keep a Changelog](http://keepachangelog.com/).
 
 - Plugin now correctly works in a hybrid setup
 
-## Version 0.2.5 - 2025-06-05
+## [0.2.5] - 2025-06-05
 
 ### Fixed
 
 - Add Apache-2.0
 
-## Version 0.2.4 - 2025-05-29
+## [0.2.4] - 2025-05-29
 
 ### Fixed
 
 - Fix versions
 
-## Version 0.2.3 - 2024-10-22
+## [0.2.3] - 2024-10-22
 
 ### Fixed
 
 - Fix cds build failure
 
-## Version 0.2.2 - 2024-10-21
+## [0.2.2] - 2024-10-21
 
 ### Fixed
 
 - Build issues fixed
 
-## Version 0.2.1 - 2024-09-16
+## [0.2.1] - 2024-09-16
 
 ### Fixed
 
 - Compatibility to `@sap/cds` 8
 
-## Version 0.2.0 - 2024-03-29
+## [0.2.0] - 2024-03-29
 
 ### Fixed
 
 - Fixed code smells and Dependabot alerts
 
-## Version 0.1.0 - 2023-10-30
+## [0.1.0] - 2023-10-30
 
 ### Added
 
