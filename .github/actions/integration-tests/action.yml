@@ -1,3 +1,7 @@
+# Prerequisites:
+# - Service instance + service key: Service 'Alert Notification Service', plan 'business-notifications' in target CF environment
+# - Destination named 'SAP_Notifications' pointing to this service instance
+
 name: "Integration tests"
 description: "Run tests with BTP services being bound"
 inputs:
