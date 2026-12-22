@@ -57,7 +57,7 @@ jobs:
         with:
           ref: ${{ github.event.pull_request.head.sha || github.sha }}
       - name: Integration tests (HANA + ANS)
-        uses: ./.github/actions/integration-tests
+        uses: $/.github/actions/integration-tests
         with:
           CF_API: ${{ vars.CF_API }}
           CF_USER_ORIGIN: ${{ vars.CF_USER_ORIGIN }}
